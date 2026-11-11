@@ -13,6 +13,7 @@ const topics = [
   { id: "greybox", label: "Grey-box implementation", kicker: "06", type: "Delegation" },
   { id: "signals", label: "Warning signals", kicker: "07", type: "Review" },
   { id: "resources", label: "Books & resources", kicker: "08", type: "Further reading" },
+  { id: "telemetry", label: "3D Flight Recorder", kicker: "09", type: "Telemetry OS" },
 ];
 
 const cards = [
@@ -79,7 +80,41 @@ export default function Home() {
 
         <section className="warning-section" id="signals"><div className="warning-header"><div><div className="section-label coral"><span className="signal-line" /> DIAGNOSTICS / 07</div><h2>Warning signals</h2></div><p>When these show up, stop adding code and inspect the boundary.</p></div><div className="warning-list">{[["01", "Many tiny files", "Shallow modularity or premature abstraction."], ["02", "Several names for one concept", "Missing ubiquitous language."], ["03", "Large changes, few tests", "Weak feedback loop."], ["04", "One change touches many modules", "Leaky or shallow boundaries."]].map(([num, title, text]) => <div className="warning-row" key={num}><span>{num}</span><strong>{title}</strong><p>{text}</p><ArrowUpRight size={16} /></div>)}</div></section>
 
-        <section className="resources-section" id="resources"><div className="section-label"><span className="signal-line" /> FURTHER READING / 08</div><h2>Keep the signal alive.</h2><p className="resources-intro">The video’s operating model is grounded in a longer tradition of software design and craftsmanship.</p><div className="resource-list">{resources.map(([author, title, desc]) => <div className="resource-row" key={title}><div><span>{author}</span><strong>{title}</strong></div><p>{desc}</p><ArrowUpRight size={16} /></div>)}</div><footer><span>Signal Atlas / AI-assisted programming reference</span><a href="https://youtu.be/v4F1gFy-hqg?si=v5dnLiTaRSYFhbCh" target="_blank" rel="noreferrer">Source video <ArrowUpRight size={14} /></a></footer></section>
+        <section className="resources-section" id="resources"><div className="section-label"><span className="signal-line" /> FURTHER READING / 08</div><h2>Keep the signal alive.</h2><p className="resources-intro">The video’s operating model is grounded in a longer tradition of software design and craftsmanship.</p><div className="resource-list">{resources.map(([author, title, desc]) => <div className="resource-row" key={title}><div><span>{author}</span><strong>{title}</strong></div><p>{desc}</p><ArrowUpRight size={16} /></div>)}</div></section>
+
+        <section className="section-block" id="telemetry">
+          <div className="section-heading">
+            <div>
+              <div className="section-label"><span className="signal-line" /> TELEMETRY ENGINE / 09</div>
+              <h2>3D Flight Recorder & WebGL Diagnostics</h2>
+            </div>
+            <p>Live telemetry stream, draw call budgeting, and automated physics delta-time enforcement.</p>
+          </div>
+          <div className="workflow-grid">
+            <div className="workflow-step">
+              <span>60</span>
+              <strong>Target FPS</strong>
+              <p>Continuous frame rate monitoring with automatic degradation watchdog alerts.</p>
+            </div>
+            <div className="workflow-step">
+              <span>&lt;250</span>
+              <strong>Draw Call Budget</strong>
+              <p>Monitors batch GPU draw call overhead to prevent rendering thread bottlenecks.</p>
+            </div>
+            <div className="workflow-step">
+              <span>16.6ms</span>
+              <strong>Physics Step Delta</strong>
+              <p>Defensive sanitization rejects physics deltas exceeding 100ms.</p>
+            </div>
+            <div className="workflow-step">
+              <span>PORT 8099</span>
+              <strong>Telemetry API</strong>
+              <p>High-throughput ingest route serving real-time flight telemetry frames.</p>
+            </div>
+          </div>
+        </section>
+
+        <footer><span>Signal Atlas / AI-assisted programming reference &amp; 3D Telemetry OS</span><a href="https://youtu.be/v4F1gFy-hqg?si=v5dnLiTaRSYFhbCh" target="_blank" rel="noreferrer">Source video <ArrowUpRight size={14} /></a></footer>
       </main>
     </div>
   </div>;

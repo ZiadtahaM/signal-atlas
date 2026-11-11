@@ -570,6 +570,336 @@
       "activeMeshes": 30,
       "withinBudget": true,
       "timestamp": "2026-11-01T01:45:51.686Z"
+    },
+    {
+      "frameId": "frame-1793498302882-46",
+      "sceneId": "solar-system-3d",
+      "fps": 60,
+      "drawCalls": 120,
+      "deltaMs": 16.6,
+      "activeMeshes": 45,
+      "withinBudget": true,
+      "timestamp": "2026-11-01T01:58:22.882Z"
+    },
+    {
+      "frameId": "frame-1793498303357-181",
+      "sceneId": "solar-system-3d",
+      "fps": 22,
+      "drawCalls": 310,
+      "deltaMs": 45.4,
+      "activeMeshes": 180,
+      "withinBudget": false,
+      "timestamp": "2026-11-01T01:58:23.357Z"
+    },
+    {
+      "frameId": "frame-1793498529801-986",
+      "sceneId": "solar-system-3d",
+      "fps": 60,
+      "drawCalls": 110,
+      "deltaMs": 16.6,
+      "activeMeshes": 45,
+      "withinBudget": true,
+      "timestamp": "2026-11-01T02:02:09.801Z"
+    },
+    {
+      "frameId": "frame-1793498532141-275",
+      "sceneId": "solar-system-3d",
+      "fps": 60,
+      "drawCalls": 115,
+      "deltaMs": 16.6,
+      "activeMeshes": 0,
+      "withinBudget": true,
+      "timestamp": "2026-11-01T02:02:12.141Z"
+    },
+    {
+      "frameId": "frame-1793557486910-972",
+      "sceneId": "solar-system-3d",
+      "fps": 60,
+      "drawCalls": 120,
+      "deltaMs": 16.6,
+      "activeMeshes": 45,
+      "withinBudget": true,
+      "timestamp": "2026-11-01T18:24:46.910Z"
+    },
+    {
+      "frameId": "frame-1793557487439-195",
+      "sceneId": "solar-system-3d",
+      "fps": 22,
+      "drawCalls": 310,
+      "deltaMs": 45.4,
+      "activeMeshes": 180,
+      "withinBudget": false,
+      "timestamp": "2026-11-01T18:24:47.439Z"
+    },
+    {
+      "frameId": "frame-1793558842052-809",
+      "sceneId": "solar-system-3d",
+      "fps": 60,
+      "drawCalls": 120,
+      "deltaMs": 16.6,
+      "activeMeshes": 45,
+      "withinBudget": true,
+      "timestamp": "2026-11-01T18:47:22.052Z"
+    },
+    {
+      "frameId": "frame-1793558842193-91",
+      "sceneId": "solar-system-3d",
+      "fps": 22,
+      "drawCalls": 310,
+      "deltaMs": 45.4,
+      "activeMeshes": 180,
+      "withinBudget": false,
+      "timestamp": "2026-11-01T18:47:22.193Z"
+    },
+    {
+      "frameId": "frame-1793559001811-130",
+      "sceneId": "solar-system-3d",
+      "fps": 60,
+      "drawCalls": 115,
+      "deltaMs": 16.6,
+      "activeMeshes": 0,
+      "withinBudget": true,
+      "timestamp": "2026-11-01T18:50:01.811Z"
+    },
+    {
+      "frameId": "frame-1793561666364-572",
+      "sceneId": "solar-system-3d",
+      "fps": 60,
+      "drawCalls": 120,
+      "deltaMs": 16.6,
+      "activeMeshes": 45,
+      "withinBudget": true,
+      "timestamp": "2026-11-01T19:34:26.364Z"
+    },
+    {
+      "frameId": "frame-1793561666942-663",
+      "sceneId": "solar-system-3d",
+      "fps": 22,
+      "drawCalls": 310,
+      "deltaMs": 45.4,
+      "activeMeshes": 180,
+      "withinBudget": false,
+      "timestamp": "2026-11-01T19:34:26.942Z"
+    },
+    {
+      "frameId": "frame-1793561703899-268",
+      "sceneId": "solar-system-3d",
+      "fps": 60,
+      "drawCalls": 120,
+      "deltaMs": 16.6,
+      "activeMeshes": 45,
+      "withinBudget": true,
+      "timestamp": "2026-11-01T19:35:03.899Z"
+    },
+    {
+      "frameId": "frame-1793561704078-150",
+      "sceneId": "solar-system-3d",
+      "fps": 22,
+      "drawCalls": 310,
+      "deltaMs": 45.4,
+      "activeMeshes": 180,
+      "withinBudget": false,
+      "timestamp": "2026-11-01T19:35:04.078Z"
+    },
+    {
+      "frameId": "frame-1793562517276-202",
+      "sceneId": "solar-system-3d",
+      "fps": 60,
+      "drawCalls": 120,
+      "deltaMs": 16.6,
+      "activeMeshes": 45,
+      "withinBudget": true,
+      "timestamp": "2026-11-01T19:48:37.276Z"
+    },
+    {
+      "frameId": "frame-1793562517391-384",
+      "sceneId": "solar-system-3d",
+      "fps": 22,
+      "drawCalls": 310,
+      "deltaMs": 45.4,
+      "activeMeshes": 180,
+      "withinBudget": false,
+      "timestamp": "2026-11-01T19:48:37.391Z"
+    },
+    {
+      "frameId": "frame-1793650809316-220",
+      "sceneId": "solar-system-3d",
+      "fps": 60,
+      "drawCalls": 120,
+      "deltaMs": 16.6,
+      "activeMeshes": 45,
+      "withinBudget": true,
+      "timestamp": "2026-11-02T20:20:09.317Z"
+    },
+    {
+      "frameId": "frame-1793650809585-355",
+      "sceneId": "solar-system-3d",
+      "fps": 22,
+      "drawCalls": 310,
+      "deltaMs": 45.4,
+      "activeMeshes": 180,
+      "withinBudget": false,
+      "timestamp": "2026-11-02T20:20:09.585Z"
+    },
+    {
+      "frameId": "frame-1793650838802-520",
+      "sceneId": "solar-system-3d",
+      "fps": 60,
+      "drawCalls": 120,
+      "deltaMs": 16.6,
+      "activeMeshes": 45,
+      "withinBudget": true,
+      "timestamp": "2026-11-02T20:20:38.802Z"
+    },
+    {
+      "frameId": "frame-1793650838910-995",
+      "sceneId": "solar-system-3d",
+      "fps": 22,
+      "drawCalls": 310,
+      "deltaMs": 45.4,
+      "activeMeshes": 180,
+      "withinBudget": false,
+      "timestamp": "2026-11-02T20:20:38.910Z"
+    },
+    {
+      "frameId": "frame-1793652547900-272",
+      "sceneId": "solar-system-3d",
+      "fps": 60,
+      "drawCalls": 120,
+      "deltaMs": 16.6,
+      "activeMeshes": 45,
+      "withinBudget": true,
+      "timestamp": "2026-11-02T20:49:07.900Z"
+    },
+    {
+      "frameId": "frame-1793652548382-724",
+      "sceneId": "solar-system-3d",
+      "fps": 22,
+      "drawCalls": 310,
+      "deltaMs": 45.4,
+      "activeMeshes": 180,
+      "withinBudget": false,
+      "timestamp": "2026-11-02T20:49:08.382Z"
+    },
+    {
+      "frameId": "frame-1793653238418-908",
+      "sceneId": "solar-system-3d",
+      "fps": 60,
+      "drawCalls": 120,
+      "deltaMs": 16.6,
+      "activeMeshes": 45,
+      "withinBudget": true,
+      "timestamp": "2026-11-02T21:00:38.418Z"
+    },
+    {
+      "frameId": "frame-1793653238790-790",
+      "sceneId": "solar-system-3d",
+      "fps": 22,
+      "drawCalls": 310,
+      "deltaMs": 45.4,
+      "activeMeshes": 180,
+      "withinBudget": false,
+      "timestamp": "2026-11-02T21:00:38.790Z"
+    },
+    {
+      "frameId": "frame-1793653923668-977",
+      "sceneId": "solar-system-3d",
+      "fps": 60,
+      "drawCalls": 120,
+      "deltaMs": 16.6,
+      "activeMeshes": 45,
+      "withinBudget": true,
+      "timestamp": "2026-11-02T21:12:03.668Z"
+    },
+    {
+      "frameId": "frame-1793653923892-165",
+      "sceneId": "solar-system-3d",
+      "fps": 22,
+      "drawCalls": 310,
+      "deltaMs": 45.4,
+      "activeMeshes": 180,
+      "withinBudget": false,
+      "timestamp": "2026-11-02T21:12:03.892Z"
+    },
+    {
+      "frameId": "frame-1794410609495-907",
+      "sceneId": "solar-system-3d",
+      "fps": 60,
+      "drawCalls": 120,
+      "deltaMs": 16.6,
+      "activeMeshes": 45,
+      "withinBudget": true,
+      "timestamp": "2026-11-11T15:23:29.495Z"
+    },
+    {
+      "frameId": "frame-1794410610149-313",
+      "sceneId": "solar-system-3d",
+      "fps": 22,
+      "drawCalls": 310,
+      "deltaMs": 45.4,
+      "activeMeshes": 180,
+      "withinBudget": false,
+      "timestamp": "2026-11-11T15:23:30.149Z"
+    },
+    {
+      "frameId": "frame-1794418415309-77",
+      "sceneId": "solar-system-3d",
+      "fps": 60,
+      "drawCalls": 120,
+      "deltaMs": 16.6,
+      "activeMeshes": 45,
+      "withinBudget": true,
+      "timestamp": "2026-11-11T17:33:35.309Z"
+    },
+    {
+      "frameId": "frame-1794418415525-159",
+      "sceneId": "solar-system-3d",
+      "fps": 22,
+      "drawCalls": 310,
+      "deltaMs": 45.4,
+      "activeMeshes": 180,
+      "withinBudget": false,
+      "timestamp": "2026-11-11T17:33:35.525Z"
+    },
+    {
+      "frameId": "frame-1794419738461-592",
+      "sceneId": "solar-system-3d",
+      "fps": 60,
+      "drawCalls": 120,
+      "deltaMs": 16.6,
+      "activeMeshes": 45,
+      "withinBudget": true,
+      "timestamp": "2026-11-11T17:55:38.461Z"
+    },
+    {
+      "frameId": "frame-1794419739023-160",
+      "sceneId": "solar-system-3d",
+      "fps": 22,
+      "drawCalls": 310,
+      "deltaMs": 45.4,
+      "activeMeshes": 180,
+      "withinBudget": false,
+      "timestamp": "2026-11-11T17:55:39.023Z"
+    },
+    {
+      "frameId": "frame-1794420114327-86",
+      "sceneId": "solar-system-3d",
+      "fps": 60,
+      "drawCalls": 120,
+      "deltaMs": 16.6,
+      "activeMeshes": 45,
+      "withinBudget": true,
+      "timestamp": "2026-11-11T18:01:54.327Z"
+    },
+    {
+      "frameId": "frame-1794420114473-732",
+      "sceneId": "solar-system-3d",
+      "fps": 22,
+      "drawCalls": 310,
+      "deltaMs": 45.4,
+      "activeMeshes": 180,
+      "withinBudget": false,
+      "timestamp": "2026-11-11T18:01:54.473Z"
     }
   ]
 }
