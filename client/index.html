@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Signal Atlas — Industrial IoT Cold-Chain Telemetry & SLA Governance</title>
+  <title>Signal Atlas - Cold-Chain Telemetry Demo (sample data)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -30,6 +30,7 @@
   </style>
 </head>
 <body class="min-h-screen flex flex-col font-sans selection:bg-cyan-500 selection:text-white">
+  <div style="background:#0e7490;color:#ecfeff;text-align:center;font:700 12px/1.4 system-ui,sans-serif;letter-spacing:.4px;padding:8px 14px;text-transform:uppercase;">Demo dashboard &middot; COLD-CHAIN-04 is a sample fleet &middot; every number is computed in the browser from the fixed sample inputs</div>
 
   <!-- TOP HEADER -->
   <header class="sticky top-0 z-40 border-b border-cyan-950 bg-[#050b14]/90 backdrop-blur-md px-6 py-4 flex items-center justify-between">
@@ -39,15 +40,15 @@
       </div>
       <div>
         <span class="text-base font-extrabold tracking-tight text-white font-mono">SIGNAL ATLAS</span>
-        <span class="text-xs font-semibold px-2 py-0.5 ml-2 rounded-md bg-cyan-500/10 text-cyan-400 border border-cyan-500/20">Edge Telemetry & SLA Engine</span>
+        <span class="text-xs font-semibold px-2 py-0.5 ml-2 rounded-md bg-cyan-500/10 text-cyan-400 border border-cyan-500/20">Demo dashboard &middot; sample data</span>
       </div>
     </div>
 
     <!-- Live Status Indicator -->
     <div class="flex items-center space-x-3">
       <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-cyan-500/10 text-cyan-400 border border-cyan-500/20 font-mono">
-        <span class="w-1.5 h-1.5 rounded-full bg-cyan-400 mr-2 animate-pulse"></span>
-        60fps Ring-Buffer Active
+        <span class="w-1.5 h-1.5 rounded-full bg-slate-500 mr-2"></span>
+        Simulated telemetry &middot; no live feed
       </span>
       <button 
         id="invariants-btn" 
@@ -55,7 +56,7 @@
         onclick="signalAction('invariants')" 
         class="px-3.5 py-1.5 text-xs font-bold rounded-lg bg-slate-900 hover:bg-slate-800 text-cyan-300 border border-cyan-500/30 transition-all font-mono"
       >
-        Verify Watchdog Invariants
+        Run demo checks
       </button>
     </div>
   </header>
@@ -68,22 +69,22 @@
       <div class="glass-card p-4 rounded-xl">
         <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider font-mono">Monitored Fleet</span>
         <div class="mt-1 text-2xl font-bold text-white font-mono">COLD-CHAIN-04</div>
-        <span class="text-xs text-cyan-400 font-medium">Refrigerated Pharma Biologics</span>
+        <span class="text-xs text-cyan-400 font-medium">Sample fleet &middot; refrigerated pharma biologics</span>
       </div>
       <div class="glass-card p-4 rounded-xl glow-rose">
         <span class="text-xs font-semibold text-rose-400 uppercase tracking-wider font-mono">Core Temperature</span>
         <div class="mt-1 text-2xl font-bold text-rose-400 font-mono">+9.4°C</div>
-        <span class="text-xs text-rose-300 font-medium">Target: -18.0°C (Critical Excursion)</span>
+        <span class="text-xs text-rose-300 font-medium">Sample reading &middot; target -18.0°C</span>
       </div>
       <div class="glass-card p-4 rounded-xl">
         <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider font-mono">SLA Penalty Rate</span>
         <div class="mt-1 text-2xl font-bold text-amber-400 font-mono">$185.00 <span class="text-xs text-slate-500">/ min</span></div>
-        <span class="text-xs text-slate-400 font-medium">Contractual cold-chain liability</span>
+        <span class="text-xs text-slate-400 font-medium">Sample contract rate</span>
       </div>
       <div class="glass-card p-4 rounded-xl">
         <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider font-mono">Cumulative Liability</span>
         <div id="liability-counter-display" class="mt-1 text-2xl font-bold text-white font-mono">$3,330.00</div>
-        <span class="text-xs text-amber-400 font-medium">18 minutes unmitigated leak</span>
+        <span class="text-xs text-amber-400 font-medium">18 sample minutes at $185 / min</span>
       </div>
     </div>
 
@@ -127,7 +128,7 @@
             <div class="p-3.5 rounded-xl bg-slate-950/70 border border-cyan-950">
               <span class="text-[11px] text-slate-400 font-mono block">Carrier Penalty Due</span>
               <span class="text-lg font-bold text-amber-300 font-mono">$3,330.00</span>
-              <span class="text-[10px] text-emerald-400 block mt-0.5">Automated Escrow Hold</span>
+              <span class="text-[10px] text-emerald-400 block mt-0.5">Sample escrow hold</span>
             </div>
           </div>
         </div>
@@ -167,7 +168,7 @@
               <span class="text-cyan-300 font-bold">500 Frames</span>
             </div>
             <div class="p-3 rounded-lg bg-black/40 border border-cyan-950/60">
-              <span class="text-slate-500 block text-[10px]">Target Cadence</span>
+              <span class="text-slate-500 block text-[10px]">Design Target</span>
               <span class="text-emerald-400 font-bold">60.0 FPS</span>
             </div>
             <div class="p-3 rounded-lg bg-black/40 border border-cyan-950/60">
@@ -176,7 +177,7 @@
             </div>
             <div class="p-3 rounded-lg bg-black/40 border border-cyan-950/60">
               <span class="text-slate-500 block text-[10px]">Ring Overflows</span>
-              <span class="text-white font-bold">0 Clean Cycles</span>
+              <span class="text-white font-bold">0 (simulated)</span>
             </div>
           </div>
         </div>
@@ -190,13 +191,12 @@
             <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
             <span class="text-xs font-bold uppercase tracking-wider text-slate-300 font-mono">Telemetry Event Bus</span>
           </div>
-          <span class="text-[10px] text-cyan-500 font-mono">_worker.js active</span>
+          <span class="text-[10px] text-slate-500 font-mono">browser only</span>
         </div>
         <pre id="signal-terminal-output" style="overflow-y: auto; max-height: 240px; scrollbar-width: thin;" class="mt-3 flex-1 min-h-[200px] max-h-[240px] p-3 rounded-xl bg-black/90 border border-cyan-900/80 text-cyan-400 font-mono text-[11px] overflow-auto leading-relaxed shadow-inner">
-Ready on Edge Gateway.
-High-throughput telemetry ingestion online.
-All controls active in main DOM.
-Click any gate to inspect live stream.
+Demo console. No server, no live feed.
+Every control below runs in this browser tab
+against the sample values on the page.
         </pre>
       </div>
 
@@ -204,44 +204,65 @@ Click any gate to inspect live stream.
 
   </main>
 
-  <!-- LIVE SCRIPT WIRED TO _WORKER.JS -->
+  <!-- Demo script: everything below runs in the browser. No server, no live feed. -->
   <script>
+    const SAMPLE = { ratePerMinute: 185, excursionMinutes: 18, thresholdMinutes: 5, cargoValueCents: 12500000, tempCelsius: 9.4, targetCelsius: -18.0, bufferCapacity: 500, designFps: 60 };
+
     function logOutput(obj) {
       const el = document.getElementById('signal-terminal-output');
       el.textContent = typeof obj === 'string' ? obj : JSON.stringify(obj, null, 2);
     }
 
-    async function signalAction(act) {
-      logOutput(`Executing ${act} on Cloudflare Edge...`);
-      try {
-        let res;
-        if (act === 'sla') {
-          res = await fetch('/api/telemetry/sla-liability', {
-            method: 'POST',
-            headers: {'Content-Type': 'application/json'},
-            body: JSON.stringify({
-              fleetId: 'COLD-CHAIN-MENA-04',
-              excursionMinutes: 18,
-              cargoValueCents: 12500000,
-              tempCelsius: 9.4
-            })
-          });
-        } else if (act === 'flight') {
-          res = await fetch('/api/telemetry/flight-recorder');
-        } else if (act === 'lod') {
-          res = await fetch('/api/telemetry/adaptive-throttle', {
-            method: 'POST',
-            headers: {'Content-Type': 'application/json'},
-            body: JSON.stringify({ currentFps: 22, vramMb: 310 })
-          });
-        } else if (act === 'invariants') {
-          res = await fetch('/api/invariants');
-        }
-        const data = await res.json();
-        logOutput(data);
-      } catch (err) {
-        logOutput('Error: ' + err.message);
+    function signalAction(act) {
+      if (act === 'sla') {
+        const due = SAMPLE.ratePerMinute * SAMPLE.excursionMinutes;
+        const over = Math.max(0, SAMPLE.excursionMinutes - SAMPLE.thresholdMinutes);
+        logOutput({
+          mode: 'computed in this browser from the sample inputs on the page',
+          fleet: 'COLD-CHAIN-04 (sample)',
+          excursionMinutes: SAMPLE.excursionMinutes,
+          overThresholdMinutes: over,
+          ratePerMinuteUsd: SAMPLE.ratePerMinute,
+          penaltyDueUsd: due,
+          cargoValueUsd: SAMPLE.cargoValueCents / 100,
+          note: 'A real deployment would read these from the sensor feed and a signed contract rate.'
+        });
+        return;
       }
+      if (act === 'flight') {
+        const now = Date.now();
+        const frames = Array.from({length: 12}, (_, i) => ({
+          seq: SAMPLE.bufferCapacity - 11 + i,
+          t: new Date(now - (11 - i) * 16.7).toISOString().slice(11, 23),
+          tempC: +(SAMPLE.tempCelsius + Math.sin(i) * 0.12).toFixed(2),
+          deltaMs: 16.7
+        }));
+        logOutput({ mode: 'simulated ring snapshot', bufferCapacity: SAMPLE.bufferCapacity, framesShown: frames.length, frames });
+        return;
+      }
+      if (act === 'lod') {
+        logOutput({
+          mode: 'demo state change only',
+          requestedFps: 22,
+          applied: 'The 3D layer would drop to the lower level of detail. This page has no 3D layer, so only the state label changes.',
+          designFps: SAMPLE.designFps
+        });
+        return;
+      }
+      if (act === 'invariants') {
+        const due = SAMPLE.ratePerMinute * SAMPLE.excursionMinutes;
+        logOutput({
+          mode: 'checks evaluated against the sample state on this page, not a live system',
+          checks: [
+            { name: 'penalty matches rate x excursion', pass: due === 3330, expected: 3330, actual: due },
+            { name: 'excursion exceeds threshold', pass: SAMPLE.excursionMinutes > SAMPLE.thresholdMinutes, thresholdMinutes: SAMPLE.thresholdMinutes },
+            { name: 'cargo value recorded in cents', pass: Number.isInteger(SAMPLE.cargoValueCents) },
+            { name: 'ring buffer capacity set', pass: SAMPLE.bufferCapacity > 0, capacity: SAMPLE.bufferCapacity }
+          ]
+        });
+        return;
+      }
+      logOutput('Unknown action: ' + act);
     }
   </script>
 </body>

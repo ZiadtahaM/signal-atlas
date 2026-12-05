@@ -1,101 +1,53 @@
-# Signal Atlas
+# Signal Atlas - cold-chain telemetry dashboard (demo)
 
 **Live demo:** https://ziadtaham.github.io/signal-atlas/
 
+A dark, dense operations dashboard for a cold-chain pharma fleet. One fleet, one excursion, one financial consequence: the page shows a temperature breach, converts it into a contractual penalty per minute, and keeps a ring buffer of the frames that led to it.
 
-## Visual Preview
+It is a front-end demo. There is no sensor feed and no backend. Every number on the page comes from a fixed sample set held in the page's own script, and the page says so at the top.
 
-<div align="center">
-  <img src="docs/images/preview.png" alt="Signal Atlas Interactive Field Guide Interface Preview" width="100%" style="border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,0.15);" />
-</div>
+## What the page does
 
+- **Fleet summary row** - fleet id, core temperature against target, penalty rate, cumulative liability.
+- **SLA liability panel** - excursion duration, insured cargo value and the penalty due, with a button that recomputes the liability in the browser from the sample inputs.
+- **Flight recorder panel** - a simulated 500-frame ring buffer; "Capture Ring Snapshot" writes twelve sample frames into the console, and "Throttle LOD" changes a state label.
+- **Demo checks** - evaluates four checks against the sample state on the page (penalty equals rate times excursion, excursion over threshold, cargo value in cents, buffer capacity set) and prints the results.
+- **Console panel** - where every control writes its output.
 
-A searchable field guide for AI-assisted software engineering, built as a reference companion to the principles of John Ousterhout, Eric Evans, and Kent Beck.
+Nothing is fetched from a server. An earlier version of this page called `/api/telemetry/...` endpoints on a Cloudflare worker; on a static host those calls fail, so the controls now compute locally. `client/_worker.js` is that worker, kept in the repo for reference and not used by the live demo.
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-signal--atlas--guide.pages.dev-0284c7?style=for-the-badge&logo=cloudflare)](https://signal-atlas-guide.pages.dev)
+## Sample data, plainly
 
-## What it is
-
-Signal Atlas extracts the engineering principles that stay relevant when an AI is writing most of the code. The core argument: AI makes generation cheap. It doesn't make design, maintenance, or changeability cheap.
-
-The guide covers eight areas:
-
-| # | Topic | Focus |
-|---|-------|-------|
-| 01 | The central thesis | Strategic vs. tactical split |
-| 02 | AI development workflow | Understand → Design → Name → Specify → Implement → Review |
-| 03 | Ubiquitous language | One concept, one name across code, docs, and tests |
-| 04 | TDD as a speed limit | Stop the agent from outrunning its headlights |
-| 05 | Deep vs. shallow modules | Substantial behavior behind a small interface |
-| 06 | Grey-box implementation | Human owns the contract, agent owns the how |
-| 07 | Warning signals | When to stop adding code and inspect the boundary |
-| 08 | Books and resources | The longer tradition behind these ideas |
+- Fleet `COLD-CHAIN-04` is invented.
+- The temperature, cargo value, contract rate and excursion length are fixed sample values, not readings.
+- `$185 / min` and `$125,000` cargo value are sample inputs; the liability figure is their product, computed on the page.
+- The ring buffer is simulated frame by frame in the browser.
+- The design target of 60 fps is a target, not a measured rate. This page has no 3D layer to measure.
 
 ## Stack
 
-| Layer | Technology |
-|-------|------------|
-| UI | React 19, TypeScript, Tailwind CSS v4 |
-| Routing | Wouter |
-| Components | Radix UI primitives, shadcn/ui patterns |
-| Animations | Framer Motion |
-| Charts | Recharts |
-| Toasts | Sonner |
-| Build | Vite 7, esbuild (server bundle) |
-| Server | Express (static file server, SPA fallback) |
-| Maps | Google Maps JS API (proxied via Forge) |
-| Package manager | pnpm |
+Static HTML, Tailwind via CDN, and vanilla JavaScript. No build step for the live demo: the deployed page is `client/index.html` copied to the `gh-pages` branch.
 
-## Architecture
+The repo also contains a React 19 + Vite + TypeScript app shell (`client/src`, `server/`), a set of domain tests, and a Cloudflare worker. Those are from earlier directions of this project - a WebGL telemetry engine with a five-gate test harness, and before that a written field guide to AI-assisted engineering - and none of them are what the live demo runs.
 
-```
-signal-atlas/
-├── client/
-│   ├── src/
-│   │   ├── components/
-│   │   │   ├── ui/          # Radix-based primitives
-│   │   │   ├── Map.tsx      # Google Maps integration with typed props
-│   │   │   └── ManusDialog.tsx
-│   │   ├── hooks/
-│   │   │   ├── useComposition.ts
-│   │   │   ├── useMobile.tsx
-│   │   │   └── usePersistFn.ts
-│   │   ├── contexts/
-│   │   │   └── ThemeContext.tsx
-│   │   └── pages/
-│   │       └── Home.tsx     # Main guide page (87 lines)
-│   └── public/
-├── server/
-│   └── index.ts             # Express static server + SPA fallback
-├── vite.config.ts
-└── package.json
-```
+## Earlier directions still in the repo
 
-The server has one job: serve the Vite-built `dist/public` directory and return `index.html` for every unmatched route. No database, no sessions, no API layer.
+| Path | What it is | Used by the live demo |
+|---|---|---|
+| `client/index.html` | The dashboard that is deployed | Yes |
+| `client/_worker.js` | Cloudflare worker with the `/api/telemetry/*` endpoints | No |
+| `client/src`, `server/` | React/Vite app shell from the field-guide direction | No |
+| `scripts/`, `test/` | Five-gate test harness (SQLite, idempotency, DOM scan, Playwright reload) | No |
+| `UBIQUITOUS_LANGUAGE.md`, `docs/` | Domain notes from the WebGL engine direction | No |
 
-## Local setup
+## Run it locally
 
 ```bash
-# Install
-pnpm install
-
-# Dev server (Vite HMR + Express)
-pnpm dev
-
-# Type check
-pnpm check
-
-# Production build
-pnpm build
-
-# Run production build
-pnpm start
+npx serve client      # serve the dashboard as-is
 ```
 
-## Reference books in the guide
+Or open `client/index.html` directly in a browser.
 
-- John Ousterhout, *A Philosophy of Software Design*
-- Eric Evans, *Domain-Driven Design*
-- Kent Beck, *Extreme Programming Explained*
-- Frederick P. Brooks, *The Design of Design*
-- David Thomas & Andrew Hunt, *The Pragmatic Programmer*
+## Honest notes
+
+This is a design and front-end build of an operations dashboard, not a working telemetry product. It has no authentication, no persistence and no live data. The numbers are sample values and the console output is generated in the browser so the controls do something visible instead of failing.
